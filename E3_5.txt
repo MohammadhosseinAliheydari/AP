@@ -1,0 +1,49 @@
+package exp03;
+
+public class E5_5 {
+    public static void main(String[] args) {
+        int[][] matrix = {
+                {1, 2, 3, 4},
+                {5, 6, 7, 8},
+                {9, 10, 11, 12},
+                {13, 14, 15, 16}
+        };
+
+
+        int removeRow = 1;
+        int removeCol = 2;
+
+
+        int newRows = matrix.length - 1;
+        int newCols = matrix[0].length - 1;
+
+
+        int[][] result = new int[newRows][newCols];
+
+
+        int r = 0;
+        for (int i = 0; i < matrix.length; i++) {
+            if (i == removeRow) continue;
+
+
+            int c = 0;
+            for (int j = 0; j < matrix[i].length; j++) {
+                if (j == removeCol) continue;
+
+
+                result[r][c] = matrix[i][j];
+                c++;
+            }
+            r++;
+        }
+
+
+        System.out.println("Matrix after removing row " + removeRow + " and column " + removeCol + ":");
+        for (int i = 0; i < result.length; i++) {
+            for (int j = 0; j < result[i].length; j++) {
+                System.out.print(result[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
