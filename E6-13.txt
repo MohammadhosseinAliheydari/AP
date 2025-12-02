@@ -1,0 +1,28 @@
+//E6.13
+import java.util.Scanner;
+
+public class ConvertToBinary {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter the decimal number to convert:");
+        int number = scanner.nextInt();
+
+        if (number == 0) {
+            System.out.println("00000000");
+        } else if (number > 0) {
+            int temp = number;
+            String binary = "";
+
+            while (temp > 0) {
+                int bit = temp % 2;
+                binary = bit + binary;
+                temp = temp / 2;
+            }
+
+            System.out.println(binary);
+
+        } else {
+            System.out.println("Negative numbers not supported.");
+        }
+    }
+}

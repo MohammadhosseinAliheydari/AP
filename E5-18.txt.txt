@@ -1,0 +1,38 @@
+//E5.18 مرتب کردن استرینگ
+import javax.swing.*;
+import java.util.Scanner;
+public class SortStrings {
+        public static void main(String[] args) {
+            Scanner input = new Scanner(System.in);
+            String strTemp= "";
+
+
+                System.out.print("Enter three strings: ");
+                String str1 = input.next();
+                String str2 = input.next();
+                String str3 = input.next();
+
+                if (str1.charAt(0) > str2.charAt(0)) {
+                    strTemp = str1;
+                    str1 = str2;
+                    str2 = strTemp;
+                }
+                if (str1.charAt(0) > str3.charAt(0)) {
+                    strTemp = str1;
+                    str1 = str3;
+                    str3 = strTemp;
+                }
+                if (str3.charAt(0) < str2.charAt(0)) {
+                    strTemp = str3;
+                    str3 = str2;
+                    str2 = strTemp;
+                }
+
+
+                System.out.println(str1);
+                System.out.println(str2);
+                System.out.println(str3);
+
+            }
+
+}

@@ -1,0 +1,20 @@
+//E6.1(e)
+import java.util.Scanner;
+public class SumDigitsOfOddOneInput {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("enter the count for number: ");
+        int number = input.nextInt();
+        int sumodddigits=0;
+        while(number>0){
+            int raghameakhar=number%10;
+            if(raghameakhar%2!=0){
+                sumodddigits+=raghameakhar;
+            }
+            number=number/10;
+        }
+        System.out.print("جمع ارقام فرد عدد مذبور: "+sumodddigits);
+
+    }
+}
